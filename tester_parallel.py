@@ -1,4 +1,4 @@
-import vending_machine as vm
+import vending_machine_parallel as vm
 import threading
 
 # SETUP: Reset to 500 Sodas
